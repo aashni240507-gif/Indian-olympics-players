@@ -1,0 +1,266 @@
+[
+    {
+        "content": "Name: Neeraj Chopra\n\nSport: Athletics\n\nEvent: Javelin Throw\n\nOlympic Medals: Gold; Silver\n\nGames (Year): Tokyo 2020; Paris 2024\n\nHome State: Haryana\n\nBorn: 1997\n\nBackground:\nFrom Panipat, Haryana. India's first Olympic gold in track and field (87.58m in Tokyo). Won silver at Paris 2024 (89.45m), becoming the only Indian with back-to-back individual Olympic medals in the same event. A subedar in the Indian Army.",
+        "metadata": {
+            "name": "Neeraj Chopra",
+            "sport": "Athletics",
+            "event": "Javelin Throw",
+            "medals": "Gold; Silver",
+            "games": "Tokyo 2020; Paris 2024",
+            "home_state": "Haryana",
+            "born": "1997"
+        }
+    },
+    {
+        "content": "Name: Abhinav Bindra\n\nSport: Shooting\n\nEvent: 10m Air Rifle\n\nOlympic Medals: Gold\n\nGames (Year): Beijing 2008\n\nHome State: Punjab / Uttarakhand\n\nBorn: 1982\n\nBackground:\nIndia's first-ever individual Olympic gold medallist. Trained in a home shooting range built by his family. Known for extreme discipline and precision.",
+        "metadata": {
+            "name": "Abhinav Bindra",
+            "sport": "Shooting",
+            "event": "10m Air Rifle",
+            "medals": "Gold",
+            "games": "Beijing 2008",
+            "home_state": "Punjab / Uttarakhand",
+            "born": "1982"
+        }
+    },
+    {
+        "content": "Name: P. V. Sindhu\n\nSport: Badminton\n\nEvent: Women's Singles\n\nOlympic Medals: Silver; Bronze\n\nGames (Year): Rio 2016; Tokyo 2020\n\nHome State: Telangana\n\nBorn: 1995\n\nBackground:\nFrom Hyderabad. First Indian woman to win two individual Olympic medals. Trained under Pullela Gopichand. World Champion in 2019.",
+        "metadata": {
+            "name": "P. V. Sindhu",
+            "sport": "Badminton",
+            "event": "Women's Singles",
+            "medals": "Silver; Bronze",
+            "games": "Rio 2016; Tokyo 2020",
+            "home_state": "Telangana",
+            "born": "1995"
+        }
+    },
+    {
+        "content": "Name: Manu Bhaker\n\nSport: Shooting\n\nEvent: 10m Air Pistol\n\nOlympic Medals: Bronze; Bronze\n\nGames (Year): Paris 2024\n\nHome State: Haryana\n\nBorn: 2002\n\nBackground:\nFrom Jhajjar, Haryana. First Indian to win two medals at a single Olympic Games (individual + mixed team with Sarabjot Singh). First Indian woman to win an Olympic shooting medal.",
+        "metadata": {
+            "name": "Manu Bhaker",
+            "sport": "Shooting",
+            "event": "10m Air Pistol",
+            "medals": "Bronze; Bronze",
+            "games": "Paris 2024",
+            "home_state": "Haryana",
+            "born": "2002"
+        }
+    },
+    {
+        "content": "Name: Mary Kom\n\nSport: Boxing\n\nEvent: Flyweight (51kg)\n\nOlympic Medals: Bronze\n\nGames (Year): London 2012\n\nHome State: Manipur\n\nBorn: 1982\n\nBackground:\nSix-time World Amateur Boxing champion (MC Mary Kom). An icon of Indian boxing and a Rajya Sabha MP. The biopic 'Mary Kom' was based on her life.",
+        "metadata": {
+            "name": "Mary Kom",
+            "sport": "Boxing",
+            "event": "Flyweight (51kg)",
+            "medals": "Bronze",
+            "games": "London 2012",
+            "home_state": "Manipur",
+            "born": "1982"
+        }
+    },
+    {
+        "content": "Name: Sushil Kumar\n\nSport: Wrestling\n\nEvent: Freestyle 66kg\n\nOlympic Medals: Bronze; Silver\n\nGames (Year): Beijing 2008; London 2012\n\nHome State: Delhi\n\nBorn: 1983\n\nBackground:\nOne of only a few Indians with two individual Olympic medals. A dominant freestyle wrestler of his era and a two-time World Championship medallist.",
+        "metadata": {
+            "name": "Sushil Kumar",
+            "sport": "Wrestling",
+            "event": "Freestyle 66kg",
+            "medals": "Bronze; Silver",
+            "games": "Beijing 2008; London 2012",
+            "home_state": "Delhi",
+            "born": "1983"
+        }
+    },
+    {
+        "content": "Name: Saina Nehwal\n\nSport: Badminton\n\nEvent: Women's Singles\n\nOlympic Medals: Bronze\n\nGames (Year): London 2012\n\nHome State: Haryana\n\nBorn: 1990\n\nBackground:\nFirst Indian to win an Olympic medal in badminton. Former world No. 1. Helped spark India's badminton boom.",
+        "metadata": {
+            "name": "Saina Nehwal",
+            "sport": "Badminton",
+            "event": "Women's Singles",
+            "medals": "Bronze",
+            "games": "London 2012",
+            "home_state": "Haryana",
+            "born": "1990"
+        }
+    },
+    {
+        "content": "Name: Sakshi Malik\n\nSport: Wrestling\n\nEvent: Freestyle 58kg\n\nOlympic Medals: Bronze\n\nGames (Year): Rio 2016\n\nHome State: Haryana\n\nBorn: 1992\n\nBackground:\nFrom Rohtak, Haryana. First Indian woman wrestler to win an Olympic medal, sealing it with a dramatic comeback in the bronze bout.",
+        "metadata": {
+            "name": "Sakshi Malik",
+            "sport": "Wrestling",
+            "event": "Freestyle 58kg",
+            "medals": "Bronze",
+            "games": "Rio 2016",
+            "home_state": "Haryana",
+            "born": "1992"
+        }
+    },
+    {
+        "content": "Name: Mirabai Chanu\n\nSport: Weightlifting\n\nEvent: 49kg\n\nOlympic Medals: Silver\n\nGames (Year): Tokyo 2020\n\nHome State: Manipur\n\nBorn: 1994\n\nBackground:\nSaikhom Mirabai Chanu opened India's medal account at Tokyo 2020. Former World Champion (2017). Known for overcoming injury setbacks.",
+        "metadata": {
+            "name": "Mirabai Chanu",
+            "sport": "Weightlifting",
+            "event": "49kg",
+            "medals": "Silver",
+            "games": "Tokyo 2020",
+            "home_state": "Manipur",
+            "born": "1994"
+        }
+    },
+    {
+        "content": "Name: Lovlina Borgohain\n\nSport: Boxing\n\nEvent: Welterweight (69kg)\n\nOlympic Medals: Bronze\n\nGames (Year): Tokyo 2020\n\nHome State: Assam\n\nBorn: 1997\n\nBackground:\nFrom Assam. One of the faces of Indian women's boxing after Mary Kom, and a multiple-time World Championship medallist.",
+        "metadata": {
+            "name": "Lovlina Borgohain",
+            "sport": "Boxing",
+            "event": "Welterweight (69kg)",
+            "medals": "Bronze",
+            "games": "Tokyo 2020",
+            "home_state": "Assam",
+            "born": "1997"
+        }
+    },
+    {
+        "content": "Name: Bajrang Punia\n\nSport: Wrestling\n\nEvent: Freestyle 65kg\n\nOlympic Medals: Bronze\n\nGames (Year): Tokyo 2020\n\nHome State: Haryana\n\nBorn: 1994\n\nBackground:\nA consistent medal-winner on the world circuit and one of India's most decorated freestyle wrestlers.",
+        "metadata": {
+            "name": "Bajrang Punia",
+            "sport": "Wrestling",
+            "event": "Freestyle 65kg",
+            "medals": "Bronze",
+            "games": "Tokyo 2020",
+            "home_state": "Haryana",
+            "born": "1994"
+        }
+    },
+    {
+        "content": "Name: Ravi Kumar Dahiya\n\nSport: Wrestling\n\nEvent: Freestyle 57kg\n\nOlympic Medals: Silver\n\nGames (Year): Tokyo 2020\n\nHome State: Haryana\n\nBorn: 1997\n\nBackground:\nFrom Sonipat, Haryana. Reached the Olympic final in a breakthrough performance at Tokyo 2020.",
+        "metadata": {
+            "name": "Ravi Kumar Dahiya",
+            "sport": "Wrestling",
+            "event": "Freestyle 57kg",
+            "medals": "Silver",
+            "games": "Tokyo 2020",
+            "home_state": "Haryana",
+            "born": "1997"
+        }
+    },
+    {
+        "content": "Name: Karnam Malleswari\n\nSport: Weightlifting\n\nEvent: 69kg\n\nOlympic Medals: Bronze\n\nGames (Year): Sydney 2000\n\nHome State: Andhra Pradesh\n\nBorn: 1975\n\nBackground:\nThe first Indian woman ever to win an Olympic medal. A pioneer who paved the way for later women champions.",
+        "metadata": {
+            "name": "Karnam Malleswari",
+            "sport": "Weightlifting",
+            "event": "69kg",
+            "medals": "Bronze",
+            "games": "Sydney 2000",
+            "home_state": "Andhra Pradesh",
+            "born": "1975"
+        }
+    },
+    {
+        "content": "Name: Leander Paes\n\nSport: Tennis\n\nEvent: Men's Singles\n\nOlympic Medals: Bronze\n\nGames (Year): Atlanta 1996\n\nHome State: West Bengal\n\nBorn: 1973\n\nBackground:\nWon a historic singles bronze at Atlanta 1996. Went on to become one of the greatest doubles players in tennis history with numerous Grand Slam titles.",
+        "metadata": {
+            "name": "Leander Paes",
+            "sport": "Tennis",
+            "event": "Men's Singles",
+            "medals": "Bronze",
+            "games": "Atlanta 1996",
+            "home_state": "West Bengal",
+            "born": "1973"
+        }
+    },
+    {
+        "content": "Name: Vijay Kumar\n\nSport: Shooting\n\nEvent: 25m Rapid Fire Pistol\n\nOlympic Medals: Silver\n\nGames (Year): London 2012\n\nHome State: Himachal Pradesh\n\nBorn: 1985\n\nBackground:\nAn Indian Army marksman who won silver at London 2012.",
+        "metadata": {
+            "name": "Vijay Kumar",
+            "sport": "Shooting",
+            "event": "25m Rapid Fire Pistol",
+            "medals": "Silver",
+            "games": "London 2012",
+            "home_state": "Himachal Pradesh",
+            "born": "1985"
+        }
+    },
+    {
+        "content": "Name: Gagan Narang\n\nSport: Shooting\n\nEvent: 10m Air Rifle\n\nOlympic Medals: Bronze\n\nGames (Year): London 2012\n\nHome State: Andhra Pradesh\n\nBorn: 1983\n\nBackground:\nA prolific rifle shooter and multiple Commonwealth/World Cup medallist who added an Olympic bronze in London.",
+        "metadata": {
+            "name": "Gagan Narang",
+            "sport": "Shooting",
+            "event": "10m Air Rifle",
+            "medals": "Bronze",
+            "games": "London 2012",
+            "home_state": "Andhra Pradesh",
+            "born": "1983"
+        }
+    },
+    {
+        "content": "Name: Swapnil Kusale\n\nSport: Shooting\n\nEvent: 50m Rifle 3 Positions\n\nOlympic Medals: Bronze\n\nGames (Year): Paris 2024\n\nHome State: Maharashtra\n\nBorn: 1995\n\nBackground:\nWon India's first-ever Olympic medal in the 50m Rifle 3 Positions event at Paris 2024, part of India's three-medal shooting haul there.",
+        "metadata": {
+            "name": "Swapnil Kusale",
+            "sport": "Shooting",
+            "event": "50m Rifle 3 Positions",
+            "medals": "Bronze",
+            "games": "Paris 2024",
+            "home_state": "Maharashtra",
+            "born": "1995"
+        }
+    },
+    {
+        "content": "Name: Aman Sehrawat\n\nSport: Wrestling\n\nEvent: Freestyle 57kg\n\nOlympic Medals: Bronze\n\nGames (Year): Paris 2024\n\nHome State: Haryana\n\nBorn: 2003\n\nBackground:\nBecame India's youngest-ever Olympic medallist at Paris 2024.",
+        "metadata": {
+            "name": "Aman Sehrawat",
+            "sport": "Wrestling",
+            "event": "Freestyle 57kg",
+            "medals": "Bronze",
+            "games": "Paris 2024",
+            "home_state": "Haryana",
+            "born": "2003"
+        }
+    },
+    {
+        "content": "Name: Sarabjot Singh\n\nSport: Shooting\n\nEvent: 10m Air Pistol Mixed\n\nOlympic Medals: Bronze\n\nGames (Year): Paris 2024\n\nHome State: Haryana\n\nBorn: 2001\n\nBackground:\nFrom Ambala, Haryana. Won mixed-team air pistol bronze alongside Manu Bhaker at Paris 2024.",
+        "metadata": {
+            "name": "Sarabjot Singh",
+            "sport": "Shooting",
+            "event": "10m Air Pistol Mixed",
+            "medals": "Bronze",
+            "games": "Paris 2024",
+            "home_state": "Haryana",
+            "born": "2001"
+        }
+    },
+    {
+        "content": "Name: K. D. Jadhav\n\nSport: Wrestling\n\nEvent: Freestyle Bantamweight\n\nOlympic Medals: Bronze\n\nGames (Year): Helsinki 1952\n\nHome State: Maharashtra\n\nBorn: 1926\n\nBackground:\nThe first athlete from independent India to win an individual Olympic medal. A trailblazer for Indian wrestling.",
+        "metadata": {
+            "name": "K. D. Jadhav",
+            "sport": "Wrestling",
+            "event": "Freestyle Bantamweight",
+            "medals": "Bronze",
+            "games": "Helsinki 1952",
+            "home_state": "Maharashtra",
+            "born": "1926"
+        }
+    },
+    {
+        "content": "Name: P. T. Usha\n\nSport: Athletics\n\nEvent: 400m Hurdles\n\nOlympic Medals: No medal (4th)\n\nGames (Year): Los Angeles 1984\n\nHome State: Kerala\n\nBorn: 1964\n\nBackground:\nThe 'Payyoli Express'. Missed a bronze at LA 1984 by 1/100th of a second - one of the most famous near-misses in Indian sport. A legendary track athlete and later President of the Indian Olympic Association.",
+        "metadata": {
+            "name": "P. T. Usha",
+            "sport": "Athletics",
+            "event": "400m Hurdles",
+            "medals": "No medal (4th)",
+            "games": "Los Angeles 1984",
+            "home_state": "Kerala",
+            "born": "1964"
+        }
+    },
+    {
+        "content": "Name: Milkha Singh\n\nSport: Athletics\n\nEvent: 400m\n\nOlympic Medals: No medal (4th)\n\nGames (Year): Rome 1960\n\nHome State: Punjab\n\nBorn: 1929\n\nBackground:\nThe 'Flying Sikh'. Narrowly missed a medal at Rome 1960. An iconic sprinter whose life inspired the film 'Bhaag Milkha Bhaag'.",
+        "metadata": {
+            "name": "Milkha Singh",
+            "sport": "Athletics",
+            "event": "400m",
+            "medals": "No medal (4th)",
+            "games": "Rome 1960",
+            "home_state": "Punjab",
+            "born": "1929"
+        }
+    }
+]
