@@ -1,56 +1,58 @@
-# 🏅 Indian Olympics Guide — RAG
+# 🏅 Indian Olympics Guide
 
-A Retrieval-Augmented Generation (RAG) application that provides
-information about Indian Olympic athletes using a structured Olympic
-dataset.
+A Retrieval-Augmented Generation (RAG) application that answers questions about Indian Olympic athletes using a structured Olympic dataset.
 
-## 🎯 Problem Statement
+The system combines **semantic search, metadata filtering, vector retrieval, and an LLM** to provide concise answers grounded in the provided dataset.
 
-Build an Indian Olympics Guide that can answer questions about India's
-Olympic athletes, their sports, events, medals, and home states.
+## 🚀 Features
 
-Example questions:
+- 🔎 Semantic search for athlete-related questions
+- 📍 Metadata-based filtering by home state
+- 🧠 Retrieval-Augmented Generation using Groq
+- 🗄️ Local Qdrant vector database
+- 🤗 Sentence Transformers embeddings
+- 📊 Retrieval evaluation
+- ⚡ Response-time measurement
+- 💬 Interactive Streamlit interface
+- 🏅 Athlete Explorer with state and sport filters
+- 🔐 API key protected using `.env`
 
-- Who won India's first individual Olympic gold?
-- Tell me about Neeraj Chopra.
-- Tell me about P. V. Sindhu.
-- Which athletes are from Haryana?
-- Who is a badminton player from Telangana?
-
----
-
-## 🏗️ Architecture
+## 🏗️ System Architecture
 
 ```text
-Indian_Olympic_Players.xlsx
-            ↓
+Indian Olympic Dataset (Excel)
+            │
+            ▼
       Data Ingestion
-      Pandas + OpenPyXL
-            ↓
-     Document Creation
-            ↓
+      Pandas / OpenPyXL
+            │
+            ▼
+    Document Creation
+            │
+            ▼
    Sentence Transformers
-    all-MiniLM-L6-v2
-            ↓
-       Embeddings
-            ↓
-        Qdrant
-     Vector Database
-            ↓
-      User Question
-            ↓
-   ┌───────────────────┐
-   │ Retrieval System  │
-   └───────────────────┘
-       ↓           ↓
- Semantic Search   Metadata Filter
-       ↓           ↓
-       └─────┬─────┘
-             ↓
+   all-MiniLM-L6-v2
+            │
+            ▼
+      Qdrant Vector DB
+            │
+            ▼
+     ┌──────────────────┐
+     │ Retrieval Layer   │
+     │                  │
+     │ Semantic Search   │
+     │        +         │
+     │ Metadata Filter  │
+     └────────┬─────────┘
+              │
+              ▼
        Retrieved Context
-             ↓
-        Groq LLM
-             ↓
-       Final Answer
-             ↓
-       Streamlit UI
+              │
+              ▼
+          Groq LLM
+              │
+              ▼
+        RAG Response
+              │
+              ▼
+        Streamlit UI
